@@ -23,5 +23,10 @@ Ik wil nog veel beter worden in coderen dus meer kennis over HTML en CSS misschi
 
 ### Voor welke indicatoren heb je echt goede bewijslast 
 
+Uhm, ik denkt voor:  Realiseert een oplossing voor een opdrachtgever en de eindgebruikers (1.1.3).....
 
+
+### Wat ging er minder goed?
+
+Het documenteren gingen minder goed. Bijvoorbeeld de structuur van mijn WIKI. Ook heb ik moeite met de juiste beschrijving bij mijn bewijslast. 
 
