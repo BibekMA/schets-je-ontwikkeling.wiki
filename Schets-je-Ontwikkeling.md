@@ -10,3 +10,18 @@ Tot nu toe verloopt het meeste redelijk soepel. Maar wat tot nu toe echt goed ga
 In de afgelopen periode hebben we veel geleerd. Zo heb ik nu een redelijke basiskennis van HTML en CSS. Naast coderen hebben we ook veel gedocumenteerd. Zo hebben we geleerd schetsen, visual hiërarchie, kleurcontrasten en toegankelijkheid van de website. 
 
 ### Wat is er allemaal aangeboden
+
+?
+
+### Wat kon je al?
+
+Ik stapte de opleiding in zonder voorkennis dus eigenlijk kon ik niks 👍 
+
+### Wat wil je de komende tijd graag leren?
+
+Ik wil nog veel beter worden in coderen dus meer kennis over HTML en CSS misschien ook al een beetje basiskennis op doen van JS. Ook heb ik nog moeite met portflow en daar zit ook verbeteringspunten in. Daarnaast zou ik nog beter willen worden in schetsen/tekenen/designen.
+
+### Voor welke indicatoren heb je echt goede bewijslast 
+
+
+
