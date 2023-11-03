@@ -33,7 +33,8 @@ Het documenteren gingen minder goed. Bijvoorbeeld de structuur van mijn WIKI. Oo
 
 # Mijn schetsen 
 
-![Uploading 20231102_135732.jpg…]()
+
+![20231102_135732](https://github.com/BibekMA/schets-je-ontwikkeling/assets/144009662/99dfb410-7086-4ffd-b0af-c1991bc7af7a)
 
 
 ![schetsennn](https://github.com/BibekMA/schets-je-ontwikkeling/assets/144009662/c39ae205-0481-4e4f-893e-bb8396f2c89a)
