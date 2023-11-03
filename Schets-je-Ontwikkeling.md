@@ -42,3 +42,4 @@ Het documenteren gingen minder goed. Bijvoorbeeld de structuur van mijn WIKI. Oo
 
 ![20231102_135737](https://github.com/BibekMA/schets-je-ontwikkeling/assets/144009662/d3739fe3-83af-42cc-9642-8995346940b4)
 
+### eindschets
